@@ -1,7 +1,11 @@
 minimumReleaseAge: 4320
+minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - esbuild
   - '@esbuild/*'
+
+audit:
+  ignorePrune: true
 
 packages:
   - .
