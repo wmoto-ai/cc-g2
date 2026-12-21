@@ -23,3 +23,6 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    groups:
+      github-actions-minor-patch:
+        update-types: ["minor", "patch"]
